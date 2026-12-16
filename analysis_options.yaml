@@ -1,0 +1,6 @@
+# This file configures the static analysis results for your project (errors,
+# warnings, and lints).
+#
+# For more information, see https://dart.dev/tools/analysis
+
+include: package:lints/recommended.yaml
