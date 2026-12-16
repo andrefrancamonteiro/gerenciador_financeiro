@@ -1,8 +1,10 @@
 # Meu Gerenciador Financeiro
 
 **Integrantes:** André França Monteiro
+
 **Trilha:** Mobile
-**Vídeo:** 
+
+**Vídeo:** https://youtu.be/43N5aCAiOsQ
 
 ## Descrição
 Gerenciador financeiro feito em Dart que roda no terminal. Permite registrar
